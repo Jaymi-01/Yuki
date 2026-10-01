@@ -144,6 +144,8 @@ def main():
         except Exception as e:
             console.print(f"\n[bold red]Fatal TUI Error:[/] {str(e)}")
             import traceback
+import utils.transport
+import utils.session
             traceback.print_exc()
         sys.exit(0)
         
